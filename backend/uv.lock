@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = ">=3.13"
 
 [[package]]
@@ -1332,7 +1332,7 @@ otel = [
 
 [[package]]
 name = "llama-cloud"
-version = "2.9.1"
+version = "2.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -1342,9 +1342,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f6/50/e15281031dcd846fc9f6d0caf721a41551ed1b6767b818a84a4318806385/llama_cloud-2.9.1.tar.gz", hash = "sha256:f7b88642bdd687491c88c51c760a5a0c1214b60c11afc80ca03ca3b7fcfdb6d1", size = 3571437, upload-time = "2026-06-25T22:18:53.976Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b6/b5/455b11e35ce79da0223c1154e408332075b92af4dfbdfd9a041f0d7ebcf9/llama_cloud-2.13.0.tar.gz", hash = "sha256:3558cef00e6694f3c1de63de5881bd6a8563a6f72f2fcdae45fc46937de6ec2f", size = 3580349, upload-time = "2026-07-22T23:22:35.879Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/ba/ce392068cb70be48baf669f2bc16b0ff21e451fe63049f6db6950225fefb/llama_cloud-2.9.1-py3-none-any.whl", hash = "sha256:78136257984eea9a012c9ade54881e4e7718e60b07d055ceff1f6fedc0651856", size = 472504, upload-time = "2026-06-25T22:18:52.479Z" },
+    { url = "https://files.pythonhosted.org/packages/10/44/93df904042cdb50999c322022a1a3dc43b4687a2eea516f54e8c85060a46/llama_cloud-2.13.0-py3-none-any.whl", hash = "sha256:bede8c3e549a03ca1f7504ffe5002eb3b2257db5e2641664a6ab2b3bef46c8c8", size = 481577, upload-time = "2026-07-22T23:22:34.02Z" },
 ]
 
 [[package]]
@@ -1610,7 +1610,7 @@ requires-dist = [
     { name = "langgraph-runtime-inmem", specifier = ">=0.30.0,<0.31.0" },
     { name = "langgraph-sdk", specifier = ">=0.4.2" },
     { name = "langsmith", extras = ["otel"], specifier = ">=0.8.5" },
-    { name = "llama-cloud", specifier = ">=2.9.1" },
+    { name = "llama-cloud", specifier = ">=2.13.0" },
     { name = "obstore", specifier = ">=0.11.0" },
     { name = "opentelemetry-api", specifier = ">=1.41.1" },
     { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.41.1" },
