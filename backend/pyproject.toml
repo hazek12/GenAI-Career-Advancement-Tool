@@ -42,7 +42,7 @@ dependencies = [
   # --- Agent server runtime (backend/ARCHITECTURE.md) ---
   # Upper bounds are compat pins required by the server code, not staleness:
   # grpcio band must match the generated proto stubs (GRPC_GENERATED_VERSION).
-  "croniter>=6.2.2",
+  "croniter>=6.2.4",
   "cloudpickle>=3.1.2",
   "cryptography>=48.0.0",
   "google-auth>=2.53.0",
